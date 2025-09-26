@@ -1,0 +1,1 @@
+import type { ReactNode, ButtonHTMLAttributes } from 'react'; export function ButtonOutline({children, ...p}:{children:ReactNode}&ButtonHTMLAttributes<HTMLButtonElement>){ return <button className='btn' {...p}>{children}</button> }
